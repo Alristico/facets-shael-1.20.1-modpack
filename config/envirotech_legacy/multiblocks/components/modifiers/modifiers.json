@@ -1,0 +1,6 @@
+{
+  "in:speed_beacon_limit:[0~24]": 24,
+  "in:speed_potion_energy_cost:[16~8192]": 64,
+  "in:luck_beacon_limit:[0~24]": 3,
+  "in:luck_potion_energy_cost:[0~8192]": 64
+}

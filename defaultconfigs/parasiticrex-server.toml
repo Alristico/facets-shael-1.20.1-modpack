@@ -1,0 +1,36 @@
+
+["Server Configs for the Parasitic Rex Mod"]
+	#The chance for the Parasitic Rex to spawn (1 in x)
+	#Range: > 1
+	"Rex Spawn Chance" = 2
+	#The amount of ticks the Parasitic Rex can chase you before it despawns
+	#Range: > 0
+	"Ticks Until Despawn" = 600
+	#The amount of ticks the Parasitic Rex can be active before it despawns
+	#Range: > 0
+	"Total Activity Ticks" = 3600
+	#The distance (in blocks) the Parasitic Rex activates (can see you)
+	#Range: > 1
+	"Activation Distance" = 35
+	#The amount of ticks it takes for the Parasitic Rex to start spawning
+	#Range: > 1
+	"Initial Spawn Time" = 8400
+	#The minimum amount of ticks between each ambient noise
+	#Range: > 1
+	"Minimum Ambient Delay" = 2400
+	#The maximum amount of ticks between each ambient noise
+	#Range: > 2
+	"Maximum Ambient Delay" = 4800
+	#The minimum amount of ticks between each rex spawn
+	#Range: > 1
+	"Min Spawn Cooldown" = 3200
+	#The maximum amount of ticks between each rex spawn
+	#Range: > 2
+	"Max Spawn Cooldown" = 12800
+	#The chance for the Parasitic Rex to flee (1 in x)
+	#Range: > 1
+	"Rex Flee Chance" = 5
+	#Should the Parasitic Rex flee?
+	#Range: 0 ~ 1
+	"Rex Flee Enabled" = 1
+

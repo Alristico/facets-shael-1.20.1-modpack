@@ -1,0 +1,23 @@
+{
+  "bo:litherite_ore": false,
+  "bo:litherite_stairs": true,
+  "bo:litherite_slabs": true,
+  "bo:erodium_ore": false,
+  "bo:erodium_stairs": true,
+  "bo:erodium_slabs": true,
+  "bo:kyronite_ore": false,
+  "bo:kyronite_stairs": true,
+  "bo:kyronite_slabs": true,
+  "bo:pladium_ore": false,
+  "bo:pladium_stairs": true,
+  "bo:pladium_slabs": true,
+  "bo:ionite_ore": false,
+  "bo:ionite_stairs": true,
+  "bo:ionite_slabs": true,
+  "bo:aethium_ore": false,
+  "bo:aethium_stairs": true,
+  "bo:aethium_slabs": true,
+  "bo:lonsdaleite_ore": false,
+  "bo:lonsdaleite_stairs": true,
+  "bo:lonsdaleite_slabs": true
+}

@@ -1,0 +1,14 @@
+{
+  "in:t1_ore_miner_energy_buffer:[1000000~2147483647]": 1000000,
+  "in:t1_ore_miner_energy_duration:[0~2147483647]": 264000,
+  "in:t2_ore_miner_energy_buffer:[2000000~2147483647]": 2000000,
+  "in:t2_ore_miner_energy_duration:[0~2147483647]": 184000,
+  "in:t3_ore_miner_energy_buffer:[3000000~2147483647]": 3000000,
+  "in:t3_ore_miner_energy_duration:[0~2147483647]": 120000,
+  "in:t4_ore_miner_energy_buffer:[4000000~2147483647]": 4000000,
+  "in:t4_ore_miner_energy_duration:[0~2147483647]": 72000,
+  "in:t5_ore_miner_energy_buffer:[5000000~2147483647]": 5000000,
+  "in:t5_ore_miner_energy_duration:[0~2147483647]": 40000,
+  "in:t6_ore_miner_energy_buffer:[6000000~2147483647]": 6000000,
+  "in:t6_ore_miner_energy_duration:[0~2147483647]": 16000
+}

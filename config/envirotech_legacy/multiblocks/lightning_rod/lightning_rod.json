@@ -1,0 +1,4 @@
+{
+  "do:lr_production_power:[2.0~4.2]": 3.8,
+  "in:lr_production_rate:[500000~1000000]": 750000
+}

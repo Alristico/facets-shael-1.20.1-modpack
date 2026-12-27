@@ -1,0 +1,14 @@
+{
+  "in:t1_botanic_miner_energy_buffer:[1000000~2147483647]": 1000000,
+  "in:t1_botanic_miner_energy_duration:[0~2147483647]": 64000,
+  "in:t2_botanic_miner_energy_buffer:[2000000~2147483647]": 2000000,
+  "in:t2_botanic_miner_energy_duration:[0~2147483647]": 32000,
+  "in:t3_botanic_miner_energy_buffer:[3000000~2147483647]": 3000000,
+  "in:t3_botanic_miner_energy_duration:[0~2147483647]": 16000,
+  "in:t4_botanic_miner_energy_buffer:[4000000~2147483647]": 4000000,
+  "in:t4_botanic_miner_energy_duration:[0~2147483647]": 8000,
+  "in:t5_botanic_miner_energy_buffer:[5000000~2147483647]": 5000000,
+  "in:t5_botanic_miner_energy_duration:[0~2147483647]": 4000,
+  "in:t6_botanic_miner_energy_buffer:[6000000~2147483647]": 6000000,
+  "in:t6_botanic_miner_energy_duration:[0~2147483647]": 2000
+}

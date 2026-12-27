@@ -1,0 +1,21 @@
+
+#General
+[general]
+	#The time before a flight event is failed
+	#Math is time + time * throttle
+	#Example: setting this to 3 would mean you have 3 seconds on the highest throttle setting, and 6 at the lowest
+	flight_event_time = 5
+	#True if TARDISes can refuel outside of rifts
+	can_fuel_outside_rifts = false
+	#The speed of the tardis in blocks per second
+	"tardis/speed" = 200
+	#FE/t to give items in the sonic port
+	"tardis/sonic_port_power" = 1
+	#Amount of FE/T the tardis' energy buffer naturally regenerates by
+	"tardis/fe_buffer_regen" = 32
+
+[sonic]
+	#Sonic Settings
+	#The distance at which sonics can interact with blocks
+	"sonic/block_interact" = 32.0
+
