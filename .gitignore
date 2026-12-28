@@ -32,7 +32,8 @@
 /config/jei/client/
 /config/mezz_config/client/
 /config/crash_assistant/
-/config/modpack-update-checker/
+/config/modpack-update-checker/*
+!/config/modpack-update-checker/config.json
 /config/spark/
 /config/tombstone/version.info
 /config/konkrete/locals/

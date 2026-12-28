@@ -14,19 +14,19 @@
 	"Activation Distance" = 35
 	#The amount of ticks it takes for the Parasitic Rex to start spawning
 	#Range: > 1
-	"Initial Spawn Time" = 8400
+	"Initial Spawn Time" = 64000
 	#The minimum amount of ticks between each ambient noise
 	#Range: > 1
-	"Minimum Ambient Delay" = 2400
+	"Minimum Ambient Delay" = 8000
 	#The maximum amount of ticks between each ambient noise
 	#Range: > 2
-	"Maximum Ambient Delay" = 4800
+	"Maximum Ambient Delay" = 12800
 	#The minimum amount of ticks between each rex spawn
 	#Range: > 1
-	"Min Spawn Cooldown" = 3200
+	"Min Spawn Cooldown" = 16000
 	#The maximum amount of ticks between each rex spawn
 	#Range: > 2
-	"Max Spawn Cooldown" = 12800
+	"Max Spawn Cooldown" = 25600
 	#The chance for the Parasitic Rex to flee (1 in x)
 	#Range: > 1
 	"Rex Flee Chance" = 5

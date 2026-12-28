@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 9,
+  "currentVersion": "0.1.0",
+  "modpackName": "Shael",
+  "modpackAuthor": "Alristico",
+  "modpackReleaseType": "alpha",
+  "updateCheckerId": "",
+  "advanced": {
+    "bccEnabled": false,
+    "expandButton": false,
+    "updateCheckerType": 0,
+    "retroWarning": false,
+    "modpackMods": []
+  }
+}
